@@ -223,3 +223,5 @@ Shopify:
 Internationalization:
 
 - [Internationalizing your app](https://shopify.dev/docs/apps/best-practices/internationalization/getting-started)
+#   S h o p i f y - P O S - U I - C u s t o m - D i s c o u n t  
+ 

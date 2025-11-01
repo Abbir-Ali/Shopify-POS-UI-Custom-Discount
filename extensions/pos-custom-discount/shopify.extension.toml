@@ -1,0 +1,18 @@
+api_version = "2025-07"
+
+[[extensions]]
+type = "ui_extension"
+name = "Abbir's Custom Discount POS UI"
+uid = "1597ad69-7f41-cfc6-4ea6-a3324579663935f015c0"
+handle = "pos-custom-discount"
+description = "Welcome To Our Custom Discouts Feature!"
+
+# module: file that contains your extension’s source code
+# target: location where your extension appears in POS
+[[extensions.targeting]]
+module = "./src/Tile.jsx"
+target = "pos.home.tile.render"
+
+[[extensions.targeting]]
+module = "./src/Modal.jsx"
+target = "pos.home.modal.render"

@@ -1,0 +1,11 @@
+{
+  "name": "pos-custom-discount",
+  "private": true,
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@shopify/ui-extensions": "~2025.7.0",
+    "@shopify/ui-extensions-react": "2025.7.1",
+    "react-reconciler": "^0.29.0"
+  }
+}
